@@ -15,6 +15,7 @@
 | Skill | 用途 | 入口 |
 |---|---|---|
 | Product Planning | 产品机会判断、竞品研究、产品定位、产品形态选择、MVP 与路线图规划 | [SKILL.md](product-planning/SKILL.md) |
+| Requirements Analysis | 业务流程、功能与非功能需求、业务规则、数据权限、验收标准和需求追踪 | [SKILL.md](requirements-analysis/SKILL.md) |
 
 ## 新增方式
 
