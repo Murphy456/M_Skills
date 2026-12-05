@@ -19,6 +19,8 @@
 
 ### Work · 工作
 
+| Skill | 用途 | 入口 |
+|---|---|---|
 | Product Planning | 产品机会判断、竞品研究、产品定位、产品形态选择、MVP 与路线图规划 | [SKILL.md](skills/work/product-planning/SKILL.md) |
 
 ## 仓库结构
@@ -37,7 +39,13 @@ M_Skills/
 │   │       ├── references/
 │   │       └── examples/
 │   └── work/
-│       └── README.md
+│       ├── README.md
+│       └── product-planning/
+│           ├── SKILL.md
+│           ├── README.md
+│           ├── VERSION
+│           ├── references/
+│           └── examples/
 └── templates/
     └── SKILL_TEMPLATE.md
 ```
