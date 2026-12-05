@@ -12,7 +12,9 @@
 
 ## 当前收录
 
-目前还没有工作类 Skill。后续新增后会在这里维护索引，并同步更新仓库根目录 README.md。
+| Skill | 用途 | 入口 |
+|---|---|---|
+| Product Planning | 产品机会判断、竞品研究、产品定位、产品形态选择、MVP 与路线图规划 | [SKILL.md](product-planning/SKILL.md) |
 
 ## 新增方式
 
