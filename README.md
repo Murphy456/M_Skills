@@ -19,7 +19,7 @@
 
 ### Work · 工作
 
-目前还没有收录工作类 Skill。后续新增时放入 `skills/work/<skill-name>/`。
+| Product Planning | 产品机会判断、竞品研究、产品定位、产品形态选择、MVP 与路线图规划 | [SKILL.md](skills/work/product-planning/SKILL.md) |
 
 ## 仓库结构
 
