@@ -13,7 +13,7 @@
 
 | Skill | 用途 | 入口 |
 |---|---|---|
-| Personal Writer | 中文文章构思、撰写、改写和润色，逐步沉淀个人表达风格 | [SKILL.md](personal-writer/SKILL.md) |
+| Personal Writer | 中文文章构思、采访式协作创作、研究、改写和润色，逐步沉淀个人表达风格 | [SKILL.md](personal-writer/SKILL.md) |
 
 ## 新增方式
 

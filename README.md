@@ -15,7 +15,7 @@
 
 | Skill | 用途 | 入口 |
 |---|---|---|
-| Personal Writer | 中文个人文章写作、改写与润色，逐步沉淀个人表达风格 | [SKILL.md](skills/personal/personal-writer/SKILL.md) |
+| Personal Writer | 中文个人文章写作、采访式协作、研究、编辑和风格沉淀 | [SKILL.md](skills/personal/personal-writer/SKILL.md) |
 
 ### Work · 工作
 
@@ -38,21 +38,12 @@ M_Skills/
 │   │       ├── README.md
 │   │       ├── VERSION
 │   │       ├── references/
+│   │       ├── evaluations/
 │   │       └── examples/
 │   └── work/
 │       ├── README.md
 │       ├── product-planning/
-│       │   ├── SKILL.md
-│       │   ├── README.md
-│       │   ├── VERSION
-│       │   ├── references/
-│       │   └── examples/
 │       └── requirements-analysis/
-│           ├── SKILL.md
-│           ├── README.md
-│           ├── VERSION
-│           ├── references/
-│           └── examples/
 └── templates/
     └── SKILL_TEMPLATE.md
 ```
@@ -60,7 +51,7 @@ M_Skills/
 ## 组织约定
 
 - 一个 Skill 一个独立目录，目录名使用简短、稳定的 kebab-case 英文名。
-- 每个 Skill 至少有自己的 `SKILL.md`；较复杂的 Skill 可增加 `references/`、`examples/`、`assets/` 等子目录。
+- 每个 Skill 至少有自己的 `SKILL.md`；较复杂的 Skill 可增加 `references/`、`evaluations/`、`examples/`、`assets/` 等子目录。
 - 分类依据是**主要使用场景**，而不是开发者身份。跨场景 Skill 放在主要场景下，并在说明中写清适用范围。
 - Skill 的专属说明、参考资料和示例放在自己的目录里，避免不同 Skill 互相依赖或混放。
 - 新增 Skill 时同步更新本页的目录索引。
